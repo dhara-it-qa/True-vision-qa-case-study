@@ -11,6 +11,20 @@ supply chain, logistics, automotive e-commerce,
 complex mathematical calculations and mobile
 application testing.
 
+
+## Professional QA Case Study Documentation
+
+| Documentation | Core Competencies |
+|---|---|
+| [Automotive E-commerce Testing](automotive-ecommerce-testing.md) | Automotive parts, product catalog, online shopping workflows |
+| [Manufacturing ERP Testing](manufacturing-erp-testing.md) | Manufacturing software, ERP, engineering measurements |
+| [Mathematical Calculation Testing](mathematical-calculation-testing.md) | Complex calculations, component dimensions, numerical accuracy |
+| [Supply Chain and Parcel ERP Testing](supply-chain-erp-testing.md) | Supply chain, logistics, parcel management, ERP workflows |
+| [Mobile Application Testing](mobile-application-testing.md) | Mobile functionality, UI validation, compatibility |
+| [Manual and Regression Testing](manual-regression-testing.md) | Test planning, functional testing, regression, defect management |
+| [Testing Challenges](testing-challenges.md) | Root cause analysis, complex business rules, technical troubleshooting |
+
+
 ## Business Domains
 
 - Enterprise Resource Planning (ERP)
